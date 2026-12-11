@@ -1,0 +1,88 @@
+type BusinessT struct {
+	Id           bson.ObjectID `json:"_id,omitempty" bson:"_id,omitempty"`
+	Name         string        `json:"name" bson:"name" validate:"required"`
+	Description  string        `json:"description" bson:"description"`
+	Investment   float64       `json:"investment" bson:"investement" validate:"required"`
+	ReturnTime   string        `json:"returnTime" bson:"returnTime" validate:"required"`
+	ReturnAmount float64       `json:"returnAmount" bson:"returnAmount" validate:"required"`
+}
+
+db.collection("business").insertMany([
+{
+name: "taxi",
+description: "this is a taxi business",
+investment: 10000,
+returnTime: "15m",
+returnAmount: 2000,
+},
+{
+name: "factory",
+description: "this is a factory business",
+investment: 30000,
+returnTime: "15m",
+returnAmount: 4000,
+},
+{
+name: "restaurant",
+description: "this is a restaurant business",
+investment: 50000,
+returnTime: "15m",
+returnAmount: 4000,
+},
+{
+name: "hotels",
+description: "this is a hotel business",
+investment: 500000,
+returnTime: "15m",
+returnAmount: 10000,
+},
+])
+
+.insertMany([
+{
+name: "ferrari 296 gtb",
+description: "Ferrari",
+investment: 50000000,
+returnTime: "24hr",
+returnAmount: 200000,
+},
+{
+name: "alto",
+description: "maruti",
+investment: 30000,
+returnTime: "15m",
+returnAmount: 500,
+},
+{
+name: "seltos",
+description: "kia",
+investment: 500000,
+returnTime: "15m",
+returnAmount: 4000,
+},
+{
+name: "mercedes e class",
+description: "mercedes",
+investment: 10000000,
+returnTime: "30m",
+returnAmount: 7000,
+},
+])
+
+.insertMany([
+{
+name: "lucknow land",
+description: "big land",
+investment: 5000000,
+returnTime: "24hr",
+returnAmount: 10000,
+},
+{
+name: "berlin",
+description: "small land",
+investment: 3000000,
+returnTime: "24h",
+returnAmount: 20000,
+},
+
+])
